@@ -3,6 +3,7 @@ import pipeline
 
 
 
+
 title="EfficientNetV2 Deepfakes Video Detector"
 description="EfficientNetV2 Deepfakes Image Detector by using frame-by-frame detection."
             
